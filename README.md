@@ -17,6 +17,34 @@
 <a href="https://github.com/rlaaudrhks06/Sign_Language_Ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sign-dark.svg"><img src="assets/sign-light.svg" width="207" alt="Sign Language AI. 손동작으로 알파벳 입력. 공개 저장소"></picture></a>
 <a href="https://rlaaudrhks06.github.io/rlaaudrhks06/#treluma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/treluma-dark.svg"><img src="assets/treluma-light.svg" width="418" alt="Treluma. 진행 중"></picture></a>
 <a href="https://rlaaudrhks06.github.io/rlaaudrhks06/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/page-dark.svg"><img src="assets/page-light.svg" width="418" alt="인터랙티브 페이지 열기"></picture></a>
-<a href="https://rlaaudrhks06.github.io/rlaaudrhks06/#awards"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/awards-dark.svg"><img src="assets/awards-light.svg" width="418" alt="수상과 논문. 2026.11 인공지능 루키 결선 진출 전국민 AI 경진대회, 721팀 중 상위 20팀. 2026.08 최우수상 세종 AX 해커톤, Guider. 2026.04 우수논문상 한국스마트미디어학회, NEXORA 공동 저자"></picture></a>
-<a href="https://rlaaudrhks06.github.io/rlaaudrhks06/#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="418" alt="다루는 것. 모델 학습: Python, PyTorch, Transformers, LoRA. 기기에서 실행: ONNX Runtime, CoreML, MLX, Jetson. 앱과 웹: Swift, JavaScript, Chrome Extension. 하드웨어: Pixhawk, ArduPilot, Arduino. 기초: C, Java, 시스템 해킹 실습"></picture></a>
+<a href="https://rlaaudrhks06.github.io/rlaaudrhks06/#awards"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/awards-dark.svg"><img src="assets/awards-light.svg" width="840" alt="수상과 논문. 2026.11 인공지능 루키 결선 진출 전국민 AI 경진대회, 721팀 중 상위 20팀. 2026.08 최우수상 세종 AX 해커톤, Guider. 2026.04 우수논문상 한국스마트미디어학회, NEXORA 공동 저자"></picture></a>
+</p>
+
+<h3 align="center">Tech Stack</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="Transformers"><br>
+<img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&amp;logo=onnx&amp;logoColor=white" alt="ONNX Runtime">
+<img src="https://img.shields.io/badge/Core%20ML-3A3A3C?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="Core ML">
+<img src="https://img.shields.io/badge/MLX-3A3A3C?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="MLX">
+<img src="https://img.shields.io/badge/Jetson-76B900?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="Jetson"><br>
+<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&amp;logo=swift&amp;logoColor=white" alt="Swift">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/Chrome%20Extension-4285F4?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Chrome Extension">
+<img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&amp;logo=arduino&amp;logoColor=white" alt="Arduino"><br>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&amp;logo=c&amp;logoColor=black" alt="C">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
+</p>
+
+<h3 align="center">Stats</h3>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rlaaudrhks06&amp;show_icons=true&amp;hide_rank=true&amp;hide=prs%2Ccontribs&amp;line_height=30&amp;custom_title=GitHub+Stats&amp;card_width=412&amp;border_radius=16&amp;bg_color=101113&amp;border_color=25272a&amp;title_color=f2f2f0&amp;text_color=9b9da1&amp;icon_color=f2f2f0"><img src="https://github-readme-stats.vercel.app/api?username=rlaaudrhks06&amp;show_icons=true&amp;hide_rank=true&amp;hide=prs%2Ccontribs&amp;line_height=30&amp;custom_title=GitHub+Stats&amp;card_width=412&amp;border_radius=16&amp;bg_color=f6f6f5&amp;border_color=dedfe0&amp;title_color=141517&amp;text_color=5c5f64&amp;icon_color=141517" width="412" alt="GitHub 통계"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rlaaudrhks06&amp;layout=compact&amp;langs_count=6&amp;custom_title=Most+Used+Languages&amp;card_width=412&amp;border_radius=16&amp;bg_color=101113&amp;border_color=25272a&amp;title_color=f2f2f0&amp;text_color=9b9da1&amp;icon_color=f2f2f0"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rlaaudrhks06&amp;layout=compact&amp;langs_count=6&amp;custom_title=Most+Used+Languages&amp;card_width=412&amp;border_radius=16&amp;bg_color=f6f6f5&amp;border_color=dedfe0&amp;title_color=141517&amp;text_color=5c5f64&amp;icon_color=141517" width="412" alt="많이 쓴 언어"></picture>
+</p>
+
+<p align="center">
+<a href="https://solved.ac/kmkmartin06/"><img src="http://mazassumnida.wtf/api/mini/generate_badge?boj=kmkmartin06" alt="solved.ac 티어"></a>
 </p>
