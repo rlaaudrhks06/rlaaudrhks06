@@ -2,7 +2,7 @@
 
 <a href="https://rlaaudrhks06.github.io/rlaaudrhks06/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="740" alt="rlaaudrhks06"></picture></a>
 
-### AI를 만들고, 기기 위에서 움직이게 합니다
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-intro-dark.svg"><img src="assets/title-intro-light.svg" width="400" alt="AI를 만들고, 기기 위에서 움직이게 합니다"></picture></p>
 
 사람의 목소리와 표정, 생체 신호를 이해하는 AI 모델을 만듭니다.<br>
 학습한 모델은 로봇, 워치, 드론, 브라우저에 올려 실제로 동작하게 합니다.<br>
@@ -21,7 +21,7 @@
 <a href="https://rlaaudrhks06.github.io/rlaaudrhks06/#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="368" alt="다루는 것. 모델 학습: Python, PyTorch, Transformers, LoRA. 기기에서 실행: ONNX Runtime, CoreML, MLX, Jetson. 앱과 웹: Swift, JavaScript, Chrome Extension. 하드웨어: Pixhawk, ArduPilot, Arduino. 기초: C, Java, 시스템 해킹 실습"></picture></a>
 </p>
 
-<h3 align="center">Tech Stack</h3>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-stack-dark.svg"><img src="assets/title-stack-light.svg" width="400" alt="Tech Stack"></picture></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
@@ -39,7 +39,7 @@
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
 </p>
 
-<h3 align="center">Stats</h3>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-stats-dark.svg"><img src="assets/title-stats-light.svg" width="400" alt="Stats"></picture></p>
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rlaaudrhks06&amp;show_icons=true&amp;hide_rank=true&amp;hide=prs%2Ccontribs&amp;line_height=30&amp;custom_title=GitHub+Stats&amp;card_width=368&amp;border_radius=16&amp;bg_color=101113&amp;border_color=25272a&amp;title_color=f2f2f0&amp;text_color=9b9da1&amp;icon_color=f2f2f0"><img src="https://github-readme-stats.vercel.app/api?username=rlaaudrhks06&amp;show_icons=true&amp;hide_rank=true&amp;hide=prs%2Ccontribs&amp;line_height=30&amp;custom_title=GitHub+Stats&amp;card_width=368&amp;border_radius=16&amp;bg_color=f6f6f5&amp;border_color=dedfe0&amp;title_color=141517&amp;text_color=5c5f64&amp;icon_color=141517" width="368" alt="GitHub 통계"></picture>
