@@ -4,8 +4,8 @@
 
 사람의 목소리와 표정, 몸의 신호를 이해하는 모델을 학습합니다. 그 모델을 로봇, 워치, 드론, 브라우저에 올려 실제로 쓸 수 있게 만듭니다. 정보보호로 개발을 시작해 지금은 멀티모달 AI와 온디바이스 AI에 집중하고 있습니다.
 
-<a href="https://rlaaudrhks06.github.io/rlaaudrhks06/#emotion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/emotion-dark.svg"><img src="assets/emotion-light.svg" width="368" alt="한국어 감정인식 로봇. 목소리와 표정으로 감정 인식. 인공지능 루키 721팀 중 상위 20팀. 진행 중"></picture></a>
-<a href="https://rlaaudrhks06.github.io/rlaaudrhks06/#nexora"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nexora-dark.svg"><img src="assets/nexora-light.svg" width="368" alt="NEXORA. 개인 생체리듬 분석 AI. 한국스마트미디어학회 우수논문상. 진행 중"></picture></a>
+<a href="https://github.com/rlaaudrhks06/trimodal_emotion_model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/emotion-dark.svg"><img src="assets/emotion-light.svg" width="368" alt="한국어 감정인식 로봇. 목소리와 표정으로 감정 인식. 인공지능 루키 721팀 중 상위 20팀. 진행 중"></picture></a>
+<a href="https://github.com/rlaaudrhks06/NEXORA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nexora-dark.svg"><img src="assets/nexora-light.svg" width="368" alt="NEXORA. 개인 생체리듬 분석 AI. 한국스마트미디어학회 우수논문상. 진행 중"></picture></a>
 <a href="https://github.com/wonjae1230/Guider"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/guider-dark.svg"><img src="assets/guider-light.svg" width="368" alt="Guider. 클릭할 곳을 짚는 Chrome 확장. 세종 AX 해커톤 최우수상"></picture></a>
 <a href="https://github.com/rlaaudrhks06/voice-drone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/drone-dark.svg"><img src="assets/drone-light.svg" width="368" alt="음성 명령 드론. 한국어로 조종하는 드론. 시뮬레이터에서 실험 중"></picture></a>
 <a href="https://github.com/rlaaudrhks06/depthwindow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/depthwindow-dark.svg"><img src="assets/depthwindow-light.svg" width="368" alt="depthwindow. 눈 위치를 따라가는 입체 화면. 개인 실험"></picture></a>
