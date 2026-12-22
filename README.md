@@ -4,7 +4,9 @@
 
 ### AI를 만들고, 기기 위에서 움직이게 합니다
 
-사람의 목소리와 표정, 몸의 신호를 이해하는 모델을 학습합니다. 그 모델을 로봇, 워치, 드론, 브라우저에 올려 실제로 쓸 수 있게 만듭니다. 정보보호로 개발을 시작해 지금은 멀티모달 AI와 온디바이스 AI에 집중하고 있습니다.
+사람의 목소리와 표정, 생체 신호를 이해하는 AI 모델을 만듭니다.<br>
+학습한 모델은 로봇, 워치, 드론, 브라우저에 올려 실제로 동작하게 합니다.<br>
+정보보호에서 출발해, 지금은 멀티모달 AI와 온디바이스 AI에 집중하고 있습니다.
 
 <p align="center">
 <a href="https://github.com/rlaaudrhks06/trimodal_emotion_model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/emotion-dark.svg"><img src="assets/emotion-light.svg" width="368" alt="한국어 감정인식 로봇. 목소리와 표정으로 감정 인식. 인공지능 루키 721팀 중 상위 20팀. 진행 중"></picture></a>
